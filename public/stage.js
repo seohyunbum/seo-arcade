@@ -43,7 +43,7 @@ export function openGame(game, holder, { onReady, onFail }) {
   const frame = document.createElement("iframe");
   frame.title = game.title;
   // The arcade owns full screen: a game asking for it again would hide the leave button.
-  frame.allow = "autoplay; gamepad; accelerometer; gyroscope; clipboard-write; fullscreen 'none'";
+  frame.allow = "autoplay; screen-wake-lock; gamepad; accelerometer; gyroscope; clipboard-write; fullscreen 'none'";
   const sounds = new Set();
   const media = new Set();
   let held = null;
