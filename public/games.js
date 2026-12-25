@@ -217,7 +217,7 @@ export const GAMES = [
       ["🗳️", "낮에는 이야기를 듣고 의심되는 사람에게 투표해요"],
     ],
     keep: "하던 판은 저장되지 않아요. 나가면 처음부터 해요.",
-    skin: "",
+    skin: ".phone-exit{display:none!important}", // the arcade already has a leave button right above it
     record: () => null,
   },
 ];
