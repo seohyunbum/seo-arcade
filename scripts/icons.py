@@ -27,7 +27,7 @@ def svg(size, radius, scale):
 
 OG = f"""<body style="margin:0;width:1200px;height:630px;background:#1a1533;display:flex;align-items:center;gap:44px;padding:0 60px;box-sizing:border-box;font-family:Pretendard;color:#fff6e3">
 <div style="flex:none">{svg(300, 70, 1)}</div><div><div style="font-weight:800;font-size:96px;line-height:1.1">SEO <span style="color:#ffcb45">오락실</span></div>
-<div style="font-weight:500;font-size:36px;margin-top:14px;color:#c3b9df">아이와 아빠가 만든 게임 여덟 개</div>
+<div style="font-weight:500;font-size:36px;margin-top:14px;color:#c3b9df">아이와 함께 만든 게임 여덟 개</div>
 <div style="display:grid;grid-template-columns:repeat(4,150px);gap:12px;margin-top:30px">%s</div></div></body>"""
 
 with sync_playwright() as p:
