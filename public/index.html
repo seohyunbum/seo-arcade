@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SEO 오락실</title>
+<meta name="description" content="아이와 아빠가 직접 만든 게임 여덟 개. 휴대폰에서 골라서 바로 해요.">
+<meta name="theme-color" content="#1a1533">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SEO 오락실">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="SEO 오락실">
+<meta property="og:description" content="아이와 아빠가 직접 만든 게임 여덟 개">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://seohyunbum.github.io/seo-arcade/icons/og.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="preload" href="./fonts/arcade-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css?v=__BUILD__">
+</head>
+<body>
+<!-- Family studio intro: the shared file, byte for byte. Plays once each time the app opens. -->
+<script src="./studio-ident.js"></script>
+
+<main id="lobby">
+  <header class="top">
+    <h1 class="sign">
+      <svg viewBox="0 0 268 66" role="img" aria-label="SEO 오락실">
+        <g class="tube seo">
+          <path d="M31 21c-2-5-6-7-11-7-6 0-11 3-11 9 0 12 23 6 23 19 0 7-6 10-12 10S9 49 7 43"/>
+          <path d="M66 15H46v36h20M46 32h17"/>
+          <circle cx="94" cy="33" r="18"/>
+          <ellipse class="orbit" cx="94" cy="33" rx="25" ry="8" transform="rotate(-24 94 33)"/>
+        </g>
+        <g class="tube room">
+          <path d="M154 14a10 10 0 1 1-.01 0M154 36v12M134 50h40"/>
+          <path d="M184 10h18v9h-18v10h20M213 8v28M213 21h9M188 41h25v15"/>
+          <path d="M240 9c0 10-4 16-11 20M239 18c2 6 6 9 11 11M259 8v24M234 37h25v8h-25v10h27"/>
+        </g>
+      </svg>
+    </h1>
+    <div class="top-act">
+      <button type="button" class="icon-btn" id="btn-install" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19.5h14"/></svg><span>앱 설치</span></button>
+      <button type="button" class="icon-btn" id="btn-share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L7.5 8.5M12 4l4.5 4.5M6 12v7.5h12V12"/></svg><span>알려 주기</span></button>
+    </div>
+  </header>
+  <div id="again"></div>
+  <div id="shelves"></div>
+  <footer>SEO LAB에서 아이와 아빠가 같이 만들었어요</footer>
+</main>
+
+<section id="stage" hidden aria-label="게임 화면">
+  <nav class="bar">
+    <button type="button" id="btn-leave"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5 7.5 12l7 7"/></svg><span>나가기</span></button>
+    <b id="bar-title"></b>
+    <button type="button" id="btn-how"><i aria-hidden="true">?</i><span>조작법</span></button>
+  </nav>
+  <div id="screen"></div>
+  <div id="turn" hidden>
+    <svg viewBox="0 0 120 120" aria-hidden="true"><rect x="38" y="18" width="44" height="84" rx="9"/><path d="M55 92h10"/></svg>
+    <strong>휴대폰을 옆으로 눕혀 주세요</strong>
+    <p>화면이 안 돌아가면 휴대폰의 「세로 화면 고정」을 꺼 주세요.</p>
+  </div>
+  <div id="loader" hidden></div>
+</section>
+
+<dialog id="sheet"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="./app.js?v=__BUILD__"></script>
+</body>
+</html>

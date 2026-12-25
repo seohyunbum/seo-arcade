@@ -1,0 +1,3 @@
+dist/
+.qa_tmp/
+node_modules/
