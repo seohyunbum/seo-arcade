@@ -81,18 +81,19 @@ footer { margin-top: 26px; text-align: center; color: var(--dim); font-size: 13p
 @media (hover: hover) { .cab:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px var(--c), 0 9px 0 #0a0718; } }
 
 /* ── playing ── */
-#stage { position: fixed; inset: 0; display: flex; flex-direction: column; background: #000; overscroll-behavior: none; }
+/* games in a frame cannot see the iPhone home bar, so the arcade keeps that strip free */
+#stage { position: fixed; inset: 0; padding-bottom: var(--sab); display: flex; flex-direction: column; background: #000; overscroll-behavior: none; }
 .bar { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 6px; background: var(--cabinet); padding: var(--sat) calc(4px + var(--sar)) 0 calc(4px + var(--sal)); user-select: none; -webkit-user-select: none; }
 .bar b { font-weight: 800; font-size: 14px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .bar button { display: flex; align-items: center; gap: 3px; min-width: 76px; height: 44px; padding: 0 8px; font-size: 14px; }
 .bar #btn-how { justify-content: flex-end; color: var(--dim); }
 .bar svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .bar i { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; border: 1.8px solid currentColor; font: 800 13px/1 "SEO Arcade", sans-serif; }
-#screen { flex: 1; min-width: 0; min-height: 0; position: relative; padding-bottom: 0; }
+#screen { flex: 1; min-width: 0; min-height: 0; position: relative; }
 #screen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
 /* sideways: the bar becomes a slim rail on the camera side, so games keep the full height */
 #stage.side { flex-direction: row; padding-right: var(--sar); }
-#stage.side .bar { flex-direction: column; padding: calc(4px + var(--sat)) 0 calc(4px + var(--sab)) var(--sal); }
+#stage.side .bar { flex-direction: column; padding: calc(4px + var(--sat)) 0 4px var(--sal); }
 #stage.side .bar b { writing-mode: vertical-rl; letter-spacing: .04em; }
 #stage.side .bar button { flex-direction: column; justify-content: center; gap: 1px; min-width: 0; width: 48px; height: 56px; padding: 0; font-size: 12px; }
 
